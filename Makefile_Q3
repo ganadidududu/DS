@@ -1,0 +1,13 @@
+CXX = g++
+CXXFLAGS = -std=c++11 -Wall -Wextra -Werror
+
+all: question3
+
+question3: Question3_Trie.cpp
+	$(CXX) $(CXXFLAGS) -o Question3_Trie Question3_Trie.cpp
+
+clean:
+	rm -f Question3_Trie
+
+run: question3
+	./Question3_Trie

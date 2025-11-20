@@ -1,0 +1,22 @@
+# Compiled binaries
+Question1_HashTable
+BinaryTreeTraversals
+Question3_Trie
+
+# Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Mac files
+.DS_Store

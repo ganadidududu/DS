@@ -1,0 +1,13 @@
+CXX = g++
+CXXFLAGS = -std=c++11 -Wall -Wextra -Werror
+
+all: question1
+
+question1: Question1_HashTable.cpp
+	$(CXX) $(CXXFLAGS) -o Question1_HashTable Question1_HashTable.cpp
+
+clean:
+	rm -f Question1_HashTable
+
+run: question1
+	./Question1_HashTable

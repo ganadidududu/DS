@@ -1,0 +1,13 @@
+CXX = g++
+CXXFLAGS = -std=c++11 -Wall -Wextra -Werror
+
+all: question2
+
+question2: BinaryTreeTraversals.cpp
+	$(CXX) $(CXXFLAGS) -o BinaryTreeTraversals BinaryTreeTraversals.cpp
+
+clean:
+	rm -f BinaryTreeTraversals
+
+run: question2
+	./BinaryTreeTraversals
